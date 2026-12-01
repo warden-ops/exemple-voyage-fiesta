@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:45:04.884Z",
+  "updatedAt": "2026-12-01T22:00:04.354Z",
   "source": "ghl",
   "schemaKey": "custom_objects.voyages",
   "locationId": "V90iyFBbBrCg3tpctRjc",
@@ -409,7 +409,7 @@
       ],
       "franchiseBagage": "bagages inclus dans le forfait",
       "forfaitLink": "https://www.sunwing.ca/fr/hotel/costa-rica/liberia/riu-guanacaste",
-      "endDate": "2026-11-06T00:00:00.000Z",
+      "endDate": "2026-12-06T00:00:00.000Z",
       "departureDate": "2027-03-01T00:00:00.000Z",
       "departureAirport": "Montréal (YUL)",
       "returnAirport": "Liberia (LIR)",
