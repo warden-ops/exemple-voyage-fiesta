@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:00:14.176Z",
+  "updatedAt": "2026-12-11T04:15:04.494Z",
   "source": "ghl",
   "locationId": "V90iyFBbBrCg3tpctRjc",
   "agents": [
@@ -11,6 +11,20 @@
       "slug": "agence-voyages-fiesta-et-mariage-sud"
     },
     {
+      "id": "Vjyig1Yj1XMglt7KgBrK",
+      "name": "Ann Readman",
+      "email": "ann@voyagefiesta.com",
+      "phone": "",
+      "slug": "ann-readman"
+    },
+    {
+      "id": "o6Mx5Liscw7hC4govkws",
+      "name": "Anny Blondeau",
+      "email": "anny@voyagefiesta.com",
+      "phone": "",
+      "slug": "anny-blondeau"
+    },
+    {
       "id": "0nvsiaLmrxoziqCY1cOY",
       "name": "Barbara Delisle",
       "email": "Barbara@voyagefiesta.com",
@@ -18,11 +32,466 @@
       "slug": "barbara-delisle"
     },
     {
+      "id": "pyv5NWBzuH5CsbAYxsJq",
+      "name": "Carlos Costa",
+      "email": "carlos@voyagefiesta.com",
+      "phone": "",
+      "slug": "carlos-costa"
+    },
+    {
+      "id": "re7NLq5U2FLOsvPbmNcb",
+      "name": "Carolann Fontaine",
+      "email": "carolann@voyagefiesta.com",
+      "phone": "",
+      "slug": "carolann-fontaine"
+    },
+    {
+      "id": "Z6Uqq43BScucw0iuF74k",
+      "name": "Catherine Drolet",
+      "email": "catherine@voyagefiesta.com",
+      "phone": "+15819847416",
+      "slug": "catherine-drolet"
+    },
+    {
+      "id": "ooW4tQWYA49LMKYpB2Op",
+      "name": "Chantal Séguin",
+      "email": "chantal@voyagefiesta.com",
+      "phone": "+18194467303",
+      "slug": "chantal-seguin"
+    },
+    {
+      "id": "XA2w8czrDgWdwZuU7zCo",
+      "name": "Cindy Goulet",
+      "email": "cindy.goulet@voyagefiesta.com",
+      "phone": "",
+      "slug": "cindy-goulet"
+    },
+    {
+      "id": "1pqmx7y6AnNX7i9zUAMR",
+      "name": "CRISTIAN RADU BUCSA",
+      "email": "christian.radu@voyagefiesta.com",
+      "phone": "",
+      "slug": "cristian-radu-bucsa"
+    },
+    {
+      "id": "EnLSOcXL8ITFdm0l24za",
+      "name": "Danie Cantin",
+      "email": "danie@groupereseauvoyages.ca",
+      "phone": "",
+      "slug": "danie-cantin"
+    },
+    {
+      "id": "hNWVATBBF4KCCm12vsv9",
+      "name": "DANY AUCLAIR",
+      "email": "dany@voyagefiesta.com",
+      "phone": "",
+      "slug": "dany-auclair"
+    },
+    {
+      "id": "VtiD6mbBQU9uI8atIPIy",
+      "name": "Divison Rabais Voyage",
+      "email": "Rabais@voyagefiesta.com",
+      "phone": "",
+      "slug": "divison-rabais-voyage"
+    },
+    {
+      "id": "9b9NUzcNVYs8kxqKH6kO",
+      "name": "Elisabeth Fournier Cusson",
+      "email": "elisabeth@voyagefiesta.com",
+      "phone": "+15146237512",
+      "slug": "elisabeth-fournier-cusson"
+    },
+    {
+      "id": "gLnnh4WufrAhe8c5lg8i",
+      "name": "Elsa Duchesne",
+      "email": "elsa@voyagefiesta.com",
+      "phone": "",
+      "slug": "elsa-duchesne"
+    },
+    {
+      "id": "Kb5V7XmBNVoS8uPMNLD0",
+      "name": "Émilie Fauteux",
+      "email": "efauteux@voyagefiesta.com",
+      "phone": "",
+      "slug": "emilie-fauteux"
+    },
+    {
+      "id": "wMLcKC9vzQXRwy9jrKHn",
+      "name": "Emmy Maude",
+      "email": "emmy-maude.gv@voyagefiesta.com",
+      "phone": "",
+      "slug": "emmy-maude"
+    },
+    {
+      "id": "q6PdAVYEYwa5K9VyBPql",
+      "name": "Emmy Paquet",
+      "email": "emmy.p@voyagefiesta.com",
+      "phone": "",
+      "slug": "emmy-paquet"
+    },
+    {
+      "id": "fG599Arfh45eLVOMCMLh",
+      "name": "Eric Lacasse",
+      "email": "info@voyagesfiesta.com",
+      "phone": "+18198003788",
+      "slug": "eric-lacasse"
+    },
+    {
+      "id": "fModwNjVoQORxFcLTbmr",
+      "name": "Evan DUCHESNE",
+      "email": "evan@voyagefiesta.com",
+      "phone": "",
+      "slug": "evan-duchesne"
+    },
+    {
+      "id": "trCmmZLbQHSYDocrXFey",
+      "name": "Fannie Hovington",
+      "email": "fannie@voyagefiesta.com",
+      "phone": "",
+      "slug": "fannie-hovington"
+    },
+    {
+      "id": "Ae6Ob1Br3mSWg5CG6CEd",
+      "name": "Fanny Veillette",
+      "email": "fanny@voyagefiesta.com",
+      "phone": "",
+      "slug": "fanny-veillette"
+    },
+    {
+      "id": "hANf2DOOTmZKhlG8PZrL",
+      "name": "Geneviève Gendron",
+      "email": "genevieve.voyagefiesta@gmail.com",
+      "phone": "+15149691555",
+      "slug": "genevieve-gendron"
+    },
+    {
+      "id": "q8i8QAQ1JcBFvhWX3eHG",
+      "name": "Idriss Sergio Talom",
+      "email": "idriss@voyagefiesta.com",
+      "phone": "",
+      "slug": "idriss-sergio-talom"
+    },
+    {
+      "id": "5rV1JocIfBZR7SZfYjQy",
+      "name": "Ikram Khlamech",
+      "email": "ikram.voyagefiesta@gmail.com",
+      "phone": "",
+      "slug": "ikram-khlamech"
+    },
+    {
+      "id": "qDV9MtNSEoKWBxG13nPO",
+      "name": "Isabelle Couture",
+      "email": "isabellec@voyagefiesta.com",
+      "phone": "",
+      "slug": "isabelle-couture"
+    },
+    {
+      "id": "AqNHRuqU1LbcMblXU2P5",
+      "name": "Janick Desjardins",
+      "email": "jan@voyagefiesta.com",
+      "phone": "",
+      "slug": "janick-desjardins"
+    },
+    {
+      "id": "BhhvFMtF0UsXpdnQnxzJ",
+      "name": "Jasmine Stan",
+      "email": "jasmine@mariagesud.com",
+      "phone": "+14508050808",
+      "slug": "jasmine-stan"
+    },
+    {
+      "id": "8S3hGqmRG8QF3U8vcvke",
+      "name": "JENNY MARTEL",
+      "email": "jenny.voyagefiesta@gmail.com",
+      "phone": "",
+      "slug": "jenny-martel"
+    },
+    {
+      "id": "yUCuyEISwYh4fonHYvAh",
+      "name": "Jérémie Lavoie",
+      "email": "jeremielavoie@voyagefiesta.com",
+      "phone": "",
+      "slug": "jeremie-lavoie"
+    },
+    {
+      "id": "oDRDqssqUeSBcHjxLTGy",
+      "name": "Jody Foisy",
+      "email": "jody.f@voyagefiesta.com",
+      "phone": "",
+      "slug": "jody-foisy"
+    },
+    {
+      "id": "JAzHm4pNNYLbwdFTBJsg",
+      "name": "JOHANIE MARCEAU",
+      "email": "JOANNIE@VOYAGEFIESTA.COM",
+      "phone": "",
+      "slug": "johanie-marceau"
+    },
+    {
+      "id": "Tcngo2ZPosKlHkVe7f4y",
+      "name": "Karine Tremblay",
+      "email": "karine.tremblay@voyagefiesta.com",
+      "phone": "",
+      "slug": "karine-tremblay"
+    },
+    {
+      "id": "CMV5ZlTlfOJI5lzM1Rw5",
+      "name": "Kevin Watier",
+      "email": "kevin@voyagefiesta.ca",
+      "phone": "",
+      "slug": "kevin-watier"
+    },
+    {
+      "id": "9trBnhaYfJ4GnTFfKsPu",
+      "name": "Leslie Magnan",
+      "email": "leslie@voyagefiesta.com",
+      "phone": "",
+      "slug": "leslie-magnan"
+    },
+    {
+      "id": "0MSTaFG9oYol83wA1D1H",
+      "name": "Liette Grondin",
+      "email": "liette@experiencesvip.ca",
+      "phone": "",
+      "slug": "liette-grondin"
+    },
+    {
+      "id": "k40NKOfATNWxE98OdUo1",
+      "name": "Lisanne Turcotte",
+      "email": "lisanne@voyagefiesta.com",
+      "phone": "",
+      "slug": "lisanne-turcotte"
+    },
+    {
+      "id": "OztIAPdcaFgjd1h9nO40",
+      "name": "Manon Rail",
+      "email": "manon.rail@voyagefiesta.com",
+      "phone": "",
+      "slug": "manon-rail"
+    },
+    {
+      "id": "vuPmPB4xAws7MjiYVKnI",
+      "name": "Marie Caroline Talbot Boufenzi",
+      "email": "caroline-talbot@experiencesvip.ca",
+      "phone": "",
+      "slug": "marie-caroline-talbot-boufenzi"
+    },
+    {
+      "id": "NtQOb09OmVxZ60OYEp3A",
+      "name": "Marie-Ève Dubois",
+      "email": "marie-eved@voyagefiesta.com",
+      "phone": "",
+      "slug": "marie-eve-dubois"
+    },
+    {
+      "id": "VbpQfpXtHgJ1Fab5PZPN",
+      "name": "Martine Bertrand",
+      "email": "martine@voyagefiesta.ca",
+      "phone": "",
+      "slug": "martine-bertrand"
+    },
+    {
+      "id": "cleXzbyqdpIQ1l1Kceq9",
+      "name": "Mathieu Ducharme",
+      "email": "travel.avec.math@gmail.com",
+      "phone": "",
+      "slug": "mathieu-ducharme"
+    },
+    {
+      "id": "ghvpmwoFRYkKnFAOU0nY",
+      "name": "Mélissa Trottier",
+      "email": "melissa@experiencesvip.ca",
+      "phone": "",
+      "slug": "melissa-trottier"
+    },
+    {
+      "id": "8ClU0tz3EZqL1rbsBhSc",
+      "name": "Melory Girouard",
+      "email": "melory@voyagefiesta.com",
+      "phone": "+14508881648",
+      "slug": "melory-girouard"
+    },
+    {
+      "id": "RSd6iDIjURACvyizOahA",
+      "name": "Mirlene Seide",
+      "email": "mirlene@voyagefiesta.com",
+      "phone": "",
+      "slug": "mirlene-seide"
+    },
+    {
+      "id": "7vEwomDJGUwfk2f6idzH",
+      "name": "Monika Fortin",
+      "email": "monika@voyagefiesta.com",
+      "phone": "",
+      "slug": "monika-fortin"
+    },
+    {
+      "id": "Kmy5V6XvxlkarG9gmTkD",
+      "name": "Natacha Bouffard",
+      "email": "natacha@voyagefiesta.ca",
+      "phone": "",
+      "slug": "natacha-bouffard"
+    },
+    {
+      "id": "Ng5wT2SSfcvtFhlr20w2",
+      "name": "Nathalie Bousquet",
+      "email": "nathalieb@voyagefiesta.com",
+      "phone": "",
+      "slug": "nathalie-bousquet"
+    },
+    {
+      "id": "PNZOZUVnwjq8Q2x081A7",
+      "name": "Nathaniel Dagenais",
+      "email": "nathaniel@evasionsoleil.com",
+      "phone": "",
+      "slug": "nathaniel-dagenais"
+    },
+    {
+      "id": "tTPSaMOpbjkzAZv5bUt3",
+      "name": "Nicolas Belley",
+      "email": "nicolas.b@voyagefiesta.com",
+      "phone": "",
+      "slug": "nicolas-belley"
+    },
+    {
+      "id": "ZUtAZgS0tdTo98cFIsG5",
+      "name": "Nicolas Rodrigue",
+      "email": "nicolas.rodrigue@voyagefiesta.com",
+      "phone": "",
+      "slug": "nicolas-rodrigue"
+    },
+    {
+      "id": "ILlOnU0eg74wWsPrNOA9",
+      "name": "Noémie Vincent",
+      "email": "noemie@voyagefiesta.com",
+      "phone": "",
+      "slug": "noemie-vincent"
+    },
+    {
+      "id": "r5OXAaV0in8tJUro7yNE",
+      "name": "Odrey Beaulieu",
+      "email": "odrey.beaulieu@voyagefiesta.com",
+      "phone": "",
+      "slug": "odrey-beaulieu"
+    },
+    {
+      "id": "Bsj2UEvrhaCjSJZFGMA2",
+      "name": "Olivier Meneses",
+      "email": "olivier@voyagefietsa.com",
+      "phone": "+14502784092",
+      "slug": "olivier-meneses"
+    },
+    {
+      "id": "KlZLK3ol9jLtZVQ8VOC3",
+      "name": "Pascale El Chemali",
+      "email": "pascale@voyagefiesta.com",
+      "phone": "",
+      "slug": "pascale-el-chemali"
+    },
+    {
+      "id": "hZSHDyn0UVT3RgPyw10B",
+      "name": "Patrick Girard",
+      "email": "p.girard@voyagefiesta.com",
+      "phone": "",
+      "slug": "patrick-girard"
+    },
+    {
+      "id": "cztKcpd1bspVuDl3lbhU",
+      "name": "PATRICK GIRARD",
+      "email": "patrick@croisieresluxe.ca",
+      "phone": "",
+      "slug": "patrick-girard-lbhu"
+    },
+    {
+      "id": "zzYbYuSD9yofnMm70V9p",
+      "name": "Patrick O'Farrell",
+      "email": "patrick@voyagefiesta.ca",
+      "phone": "",
+      "slug": "patrick-o-farrell"
+    },
+    {
+      "id": "cQc9zS4fUN78tqZUCtIx",
+      "name": "PAUL GADOURY",
+      "email": "paul@voyagefiesta.com",
+      "phone": "",
+      "slug": "paul-gadoury"
+    },
+    {
+      "id": "zAcQGldoLOQfLblowDmI",
+      "name": "Ronald Thériault",
+      "email": "ronald@voyagefiesta.com",
+      "phone": "",
+      "slug": "ronald-theriault"
+    },
+    {
+      "id": "Xdip2xRxyWi1n3KJaMjI",
+      "name": "Sabrina Tremblay",
+      "email": "sabrina@mariagesud.com",
+      "phone": "+15145472828",
+      "slug": "sabrina-tremblay"
+    },
+    {
+      "id": "0RctKwLd7I2nk8zkJcIg",
+      "name": "Sarah Jean Philippe",
+      "email": "sarah.jp@voyagefiesta.com",
+      "phone": "",
+      "slug": "sarah-jean-philippe"
+    },
+    {
+      "id": "ybUOweEBzd60jg2jMQUT",
+      "name": "SHIBA ANDRÉ",
+      "email": "shibanda@gmail.com",
+      "phone": "",
+      "slug": "shiba-andre"
+    },
+    {
+      "id": "P9cpIKu8jrQu8l8WRqCK",
+      "name": "Sophie Denoncourt",
+      "email": "sophie.voyagefiesta@gmail.com",
+      "phone": "",
+      "slug": "sophie-denoncourt"
+    },
+    {
+      "id": "TzVTLEnsnqKC8pJpPf7B",
+      "name": "Stéphanie Côté",
+      "email": "stephanie@voyagefiesta.com",
+      "phone": "",
+      "slug": "stephanie-cote"
+    },
+    {
+      "id": "W4Y7L2Uoszcnh87CeSHI",
+      "name": "Valérie Castonguay",
+      "email": "valerie@mariagesud.com",
+      "phone": "+14387007788",
+      "slug": "valerie-castonguay"
+    },
+    {
+      "id": "iERaWbeWruXnURio6HYJ",
+      "name": "Vanessa Vecchio",
+      "email": "INFO@EXPERIENCESVIP.CA",
+      "phone": "+14387007847",
+      "slug": "vanessa-vecchio"
+    },
+    {
+      "id": "ERBGEKTPqnCL1ola5XsU",
+      "name": "vincent Pomerleau",
+      "email": "vincent.p@voyagefiesta.com",
+      "phone": "",
+      "slug": "vincent-pomerleau"
+    },
+    {
       "id": "2k9aRsh2OkTdG7TnIiGo",
       "name": "Yancie Auclair",
       "email": "yancie@voyagefiesta.com",
       "phone": "+14505012547",
       "slug": "yancie-auclair"
+    },
+    {
+      "id": "7iPpg5OtE1AJMYiL8SQK",
+      "name": "YVAN LAPORTE",
+      "email": "yvan@voyagefiesta.com",
+      "phone": "",
+      "slug": "yvan-laporte"
     }
   ]
 }
