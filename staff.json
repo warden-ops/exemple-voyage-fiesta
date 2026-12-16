@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:15:04.494Z",
+  "updatedAt": "2026-12-16T21:45:04.708Z",
   "source": "ghl",
   "locationId": "V90iyFBbBrCg3tpctRjc",
   "agents": [
@@ -366,6 +366,13 @@
       "email": "noemie@voyagefiesta.com",
       "phone": "",
       "slug": "noemie-vincent"
+    },
+    {
+      "id": "8bcdqqMB0AfiKAqPSEL9",
+      "name": "NUAGIX ANDRE",
+      "email": "equipe.ti@nuagix.ca",
+      "phone": "",
+      "slug": "nuagix-andre"
     },
     {
       "id": "r5OXAaV0in8tJUro7yNE",
