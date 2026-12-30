@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:30:04.965Z",
+  "updatedAt": "2026-12-30T02:00:05.025Z",
   "source": "ghl",
   "schemaKey": "custom_objects.voyages",
   "locationId": "V90iyFBbBrCg3tpctRjc",
@@ -766,7 +766,7 @@
       ],
       "franchiseBagage": "bagages inclus dans le forfait",
       "forfaitLink": "https://book.vacanceswestjetquebec.com/cgi-bin/roomsforf.cgi",
-      "endDate": "2028-01-31T00:00:00.000Z",
+      "endDate": "2027-01-31T00:00:00.000Z",
       "departureDate": "2027-04-07T00:00:00.000Z",
       "departureAirport": "Montréal (YUL)",
       "returnAirport": "Cozumel (CZM)",
